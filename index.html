@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- === PURPOSE: Document metadata, viewport & stylesheet link === -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="THE NATURE LEARNING HUB — A Nature-Based Knowledge and Learning Platform built around learning directly from nature.">
+  <title>THE NATURE LEARNING HUB</title>
+
+  <!-- === PURPOSE: Link Stylesheet from css/ Folder === -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- === PURPOSE: Sticky Top Masthead (Logo Left · Field Compass Right · Crisp Bottom Scroll Line) === -->
+  <div class="top-masthead">
+    <div class="masthead-inner">
+
+      <!-- Left: Top-Left Brand Emblem (Image) with HTML-Built Stacked Text (No Box Container) -->
+      <a href="#top" class="brand-corner" aria-label="Beyond Sustainability — The Continuity Home">
+        <img src="images/logo.png" alt="Beyond Sustainability Emblem" class="brand-logo" width="52" height="52">
+        <span class="brand-main">BEYOND SUSTAINABILITY</span>
+        <span class="brand-sub">
+          <span class="brand-rule rule-left" aria-hidden="true"></span>
+          <span>THE CONTINUITY</span>
+          <span class="brand-rule rule-right" aria-hidden="true"></span>
+        </span>
+      </a>
+
+      <!-- Right: Field Compass Navigation Trigger -->
+      <button id="compass-toggle" class="compass-trigger" type="button" aria-haspopup="dialog" aria-controls="compass-dialog">
+        <span class="compass-square" aria-hidden="true"></span>
+        FIELD COMPASS
+      </button>
+
+    </div>
+  </div>
+
+  <!-- === PURPOSE: Full-Screen Interactive Field Compass Overlay === -->
+  <dialog id="compass-dialog" class="compass-dialog" aria-labelledby="compass-title">
+    <div class="compass-inner">
+      <div class="compass-head">
+        <h2 id="compass-title">Field Compass — Navigate the Living Classroom</h2>
+        <button id="compass-close" class="icon-btn" type="button" aria-label="Close navigation">✕</button>
+      </div>
+      <!-- Quick access to Foundation Folio from anywhere -->
+      <div class="compass-foundation-row">
+        <button type="button" class="folio-trigger compass-folio-btn" data-folio="about">I · ABOUT THIS SPACE</button>
+        <button type="button" class="folio-trigger compass-folio-btn" data-folio="vision">II · OUR VISION</button>
+        <button type="button" class="folio-trigger compass-folio-btn" data-folio="mission">III · OUR MISSION</button>
+      </div>
+      <div id="compass-links" class="compass-grid"></div>
+    </div>
+  </dialog>
+
+  <!-- === PURPOSE: Slide-In Archival Reading Folio for ABOUT, VISION & MISSION === -->
+  <dialog id="folio-dialog" class="folio-drawer" aria-labelledby="folio-heading">
+    <div class="folio-shell">
+      <div class="folio-topbar">
+        <div class="folio-tab-group" role="tablist" aria-label="Foundation documents">
+          <button type="button" role="tab" class="folio-tab" data-folio="about">ABOUT</button>
+          <button type="button" role="tab" class="folio-tab" data-folio="vision">VISION</button>
+          <button type="button" role="tab" class="folio-tab" data-folio="mission">MISSION</button>
+        </div>
+        <button id="folio-close" class="icon-btn" type="button" aria-label="Close reading folio">✕</button>
+      </div>
+      <article id="folio-body" class="folio-body"></article>
+    </div>
+  </dialog>
+
+  <!-- === PURPOSE: Hero Identity Space (Full-Width 1629x916 Banner + Titles + Foundation Index) === -->
+  <header class="hero-space">
+
+    <!-- Edge-to-Edge Full-Width 1629x916 Hero Banner Directly Below Masthead Border Line -->
+    <div class="hero-banner-wrap">
+      <img src="images/hero-image.jpg" alt="The Nature Learning Hub Visual Banner" class="hero-banner-img" width="1629" height="916">
+    </div>
+
+    <div class="container hero-inner">
+      <p class="sub-header-1">[a Nature-Based Knowledge and Learning Platform]</p>
+      <h1 class="main-title">THE NATURE LEARNING HUB</h1>
+      <p class="sub-header-2">An educational identity built around learning directly from nature.</p>
+
+      <!-- Unique Archival Index Bar for About, Vision & Mission -->
+      <div class="foundation-dock" aria-label="Platform Foundation">
+        <button type="button" class="foundation-tile folio-trigger" data-folio="about">
+          <span class="tile-index">01</span>
+          <span class="tile-title">ABOUT THIS SPACE</span>
+          <span class="tile-hint">Why Green Thinking matters →</span>
+        </button>
+        <button type="button" class="foundation-tile folio-trigger" data-folio="vision">
+          <span class="tile-index">02</span>
+          <span class="tile-title">OUR VISION</span>
+          <span class="tile-hint">Cultivate Green Thinking →</span>
+        </button>
+        <button type="button" class="foundation-tile folio-trigger" data-folio="mission">
+          <span class="tile-index">03</span>
+          <span class="tile-title">OUR MISSION</span>
+          <span class="tile-hint">Six guiding commitments →</span>
+        </button>
+      </div>
+
+      <div class="hero-cue">
+        <a href="#interview" class="enter-btn">BEGIN OBSERVING ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- === PURPOSE: Main Content Canvas (Populated Dynamically from js/datas.js) === -->
+  <main class="container">
+
+
+<!-- === TOP MANIFESTO BAND: Core Mission & Three Identity Pillars (With Hover Glow) === -->
+    <section id="manifesto" class="hub-section" data-label="00A · Core Purpose">
+      <div class="section-meta">FOUNDATIONAL STATEMENT / CORE IDENTITY</div>
+      <div id="manifesto-mount" class="manifesto-grid"></div>
+    </section>
+
+
+
+    <!-- === PROLOGUE SECTION: The Interview === -->
+    <section id="interview" class="hub-section" data-label="00 · The Interview">
+      <div class="section-meta">PROLOGUE / A CONVERSATION THAT MATTERS</div>
+      <div id="interview-mount"></div>
+    </section>
+
+   
+<!-- === BREATHING SPACE 01: In-Situ Photography of the Day (10 Active · Room for 20) === -->
+    <section id="photo-of-day" class="hub-section" data-label="00B · Photo of the Day">
+      <div class="section-meta">VISUAL PAUSE / IN-SITU PHOTOGRAPHY OF THE DAY</div>
+      <div class="section-row">
+        <div>
+          <h2 class="section-heading" style="margin-bottom:0.3rem;">Unedited Moment from the Living Classroom</h2>
+          <p class="potd-lead">Pause for ten seconds. Look closely at what grew quietly in natural light—uncropped by trends, unedited by filters.</p>
+        </div>
+        <div class="rotator-controls">
+          <button id="potd-today" class="ghost-btn" type="button">TODAY'S FRAME</button>
+          <button id="potd-prev" class="square-btn" type="button" aria-label="Previous photograph">←</button>
+          <span id="potd-counter" class="counter-label">01 / 10</span>
+          <button id="potd-next" class="square-btn" type="button" aria-label="Next photograph">→</button>
+        </div>
+      </div>
+      <div id="potd-mount" class="potd-stage" aria-live="polite"></div>
+      <div id="potd-strip" class="potd-strip" aria-label="Select in-situ photograph"></div>
+    </section>
+
+
+
+ <!-- === SECTION 1: Our Philosophy === -->
+    <section id="philosophy" class="hub-section" data-label="01 · Philosophy">
+      <div class="section-meta">01 / LIVING CLASSROOM</div>
+      <div id="philosophy-mount"></div>
+    </section>
+
+
+<!-- === SECTION 1C: Our Central Philosophy (Root-to-Future Cascade, 6-Step Journey & 4 Pillars) === -->
+    <section id="central-philosophy" class="hub-section" data-label="01C · Central Philosophy">
+      <div class="section-meta">CORE FOUNDATION / OUR CENTRAL PHILOSOPHY</div>
+      <div id="central-philosophy-mount" class="cp-wrapper"></div>
+    </section>
+
+
+<!-- === SECTION 1R: Bilingual Reflection & Know · Think · Act Cycle (Left Quote · Right Infograph) === -->
+    <section id="living-cycle" class="hub-section" data-label="01 · Living Cycle">
+      <div class="section-meta">LIVING CYCLE / KNOW · THINK · ACT</div>
+      <div id="cycle-mount" class="cycle-grid"></div>
+    </section>
+
+
+
+<!-- === SECTION 1A: The Complete Educational Architecture (Green Thinking Framework) === -->
+    <section id="framework" class="hub-section" data-label="01A · Framework">
+      <div class="section-meta">EDUCATIONAL ARCHITECTURE / THREE INTEGRATED LAYERS</div>
+      <div id="framework-mount"></div>
+    </section>
+
+
+
+<!-- === SECTION 1B: Foundational Literacy — 8 Thematic Learning Pathways (8 × 6 = 48 Matrix) === -->
+    <section id="pathways" class="hub-section" data-label="01B · 8 Pathways">
+      <div class="section-meta">FOUNDATIONAL LITERACY / 8 × 6 CONNECTED LEARNING MATRIX</div>
+      <div class="section-row">
+        <div>
+          <h2 class="section-heading" style="margin-bottom:0.35rem;">Thematic Learning Pathways</h2>
+          <p class="pathways-intro">
+            Eight cross-cutting foundations every learner should explore. Select any division node on a card below to connect all <strong>48 cross-linked connections</strong> directly with the six divisions.
+          </p>
+        </div>
+        <div class="matrix-badge" aria-label="8 pathways times 6 divisions equals 48 learning connections">
+          <span class="matrix-num">8 × 6</span>
+          <span class="matrix-sub">48 CONNECTIONS</span>
+        </div>
+      </div>
+      <div id="pathways-mount" class="pathways-mosaic"></div>
+    </section>
+
+    <!-- === SECTION 2: Explore Six Divisions (Connected Live with the 8 Pathways Above) === -->
+    <section id="divisions" class="hub-section" data-label="02 · Six Divisions">
+      <div class="section-meta">02 / KNOWLEDGE COLLECTIONS</div>
+      <h2 class="section-heading">Explore Six Divisions</h2>
+      <!-- Active Pathway Lens Bar (Appears Automatically When a Pathway Above Is Selected) -->
+      <div id="pathway-lens-bar" class="pathway-lens-bar" hidden></div>
+      <div id="divisions-mount" class="bento-grid"></div>
+    </section>
+
+
+<!-- === BREATHING SPACE 02: Daily Nature Quotes (30 Rotational Cards — 1 Per Day) === -->
+    <section id="nature-quotes" class="hub-section" data-label="02B · Nature Quotes">
+      <div class="section-meta">QUIET REFLECTION / 30 DAILY NATURE QUOTES</div>
+      <div class="section-row">
+        <h2 class="section-heading">A Thought from Nature Today</h2>
+        <div class="rotator-controls">
+          <button id="nq-today" class="ghost-btn" type="button">TODAY'S QUOTE</button>
+          <button id="nq-random" class="ghost-btn" type="button">SURPRISE ME ↻</button>
+          <button id="nq-prev" class="square-btn" type="button" aria-label="Previous quote">←</button>
+          <span id="nq-counter" class="counter-label">01 / 30</span>
+          <button id="nq-next" class="square-btn" type="button" aria-label="Next quote">→</button>
+        </div>
+      </div>
+      <div id="nq-mount" class="nq-stage" aria-live="polite"></div>
+    </section>
+
+
+
+
+    <!-- === SECTION 3: Featured Discoveries (Rotating Showcase) === -->
+    <section id="featured" class="hub-section" data-label="03 · Featured">
+      <div class="section-meta">03 / CURATED ROTATION</div>
+      <div class="section-row">
+        <h2 class="section-heading">Featured Discoveries</h2>
+        <div class="rotator-controls">
+          <button id="feat-prev" class="square-btn" type="button" aria-label="Previous discovery">←</button>
+          <span id="feat-counter" class="counter-label">1 / 3</span>
+          <button id="feat-next" class="square-btn" type="button" aria-label="Next discovery">→</button>
+        </div>
+      </div>
+      <div id="featured-mount" class="featured-stage" aria-live="polite"></div>
+    </section>
+
+
+<!-- === SECTION 4: Did You Know? (Surprising Global Facts — 10 Active, Scales to 100) === -->
+    <section id="did-you-know" class="hub-section" data-label="04 · Did You Know?">
+      <div class="section-meta">04 / UNEXPECTED PLANETARY TRUTHS</div>
+      <div class="section-row">
+        <div>
+          <h2 class="section-heading" style="margin-bottom:0.3rem;">Did You Know?</h2>
+          <p class="dyk-lead">Surprising, rarely discussed realities of Earth's living systems—and why they matter for global sustainability.</p>
+        </div>
+        <div class="rotator-controls">
+          <button id="dyk-random" class="ghost-btn" type="button">SURPRISE FACT ↻</button>
+          <button id="dyk-prev" class="square-btn" type="button" aria-label="Previous fact">←</button>
+          <span id="dyk-counter" class="counter-label">01 / 10</span>
+          <button id="dyk-next" class="square-btn" type="button" aria-label="Next fact">→</button>
+        </div>
+      </div>
+      <div id="dyk-mount" class="dyk-stage" aria-live="polite"></div>
+    </section>
+
+
+<!-- === SECTION 5: The Sustainability Connection (Two Distinct Global Alignment Grids) === -->
+    <section id="sustainability" class="hub-section" data-label="05 · SDG & ESD">
+      <div class="section-meta">05 / GLOBAL ALIGNMENT</div>
+      <h2 class="section-heading">The Sustainability Connection</h2>
+      <div id="sustainability-mount" class="alignment-wrapper"></div>
+    </section>
+
+
+<!-- === BREATHING SPACE 03: Look Outside Right Now (1-Minute Zero-Screen Field Prompt) === -->
+    <section id="look-outside" class="hub-section" data-label="05B · Look Outside">
+      <div class="section-meta">BREATHING SPACE / 1-MINUTE ZERO-SCREEN FIELD PROMPT</div>
+      <div class="section-row">
+        <h2 class="section-heading">Look Outside Right Now</h2>
+        <div class="rotator-controls">
+          <span id="look-counter" class="counter-label">01 / 12</span>
+          <button id="look-next" class="ghost-btn" type="button">ANOTHER PROMPT ↻</button>
+        </div>
+      </div>
+      <div id="look-mount" class="look-stage" aria-live="polite"></div>
+    </section>
+
+
+
+    <!-- === SECTION 6: Our Original Observations (Home-Garden Field Journal) === -->
+    <section id="observations" class="hub-section" data-label="06 · Observations">
+      <div class="section-meta">06 / IN-SITU FIELD NOTES</div>
+      <h2 class="section-heading">Our Original Observations</h2>
+      <div id="observations-mount" class="obs-grid"></div>
+    </section>
+
+    <!-- === SECTION 7: Latest Additions (Chronological Feed) === -->
+    <section id="latest" class="hub-section" data-label="07 · Latest">
+      <div class="section-meta">07 / NEW LEARNING MATERIAL</div>
+      <h2 class="section-heading">Latest Additions</h2>
+      <ul id="latest-mount" class="latest-list"></ul>
+    </section>
+
+
+<!-- === SECTION 7B: About the Author (Voice Behind the Living Classroom) === -->
+    <section id="author" class="hub-section" data-label="07B · About the Author">
+      <div class="section-meta">BEHIND THIS SPACE / ABOUT THE AUTHOR</div>
+      <h2 class="section-heading">About the Author</h2>
+      <div id="author-mount" class="author-stage"></div>
+    </section>
+
+
+
+<!-- === SECTION 8: Related Websites (Asymmetric Brick-Wall Showcase) === -->
+    <section id="ecosystem" class="hub-section" data-label="08 · Related Spaces">
+      <div class="section-meta">08 / CONNECTED PLATFORMS</div>
+      <h2 class="section-heading">Our Extended Living Spaces</h2>
+      <div id="ecosystem-mount" class="brick-wall-grid"></div>
+    </section>
+
+
+
+  </main>
+
+  <!-- === PURPOSE: Native 90° Lightbox Dialog for Viewing Observation Specimens === -->
+  <dialog id="specimen-modal" class="specimen-dialog" aria-labelledby="specimen-title">
+    <div class="specimen-content">
+      <button id="specimen-close" class="icon-btn modal-close" type="button" aria-label="Close specimen">✕</button>
+      <img id="specimen-img" src="" alt="" loading="lazy">
+      <div class="specimen-text">
+        <span id="specimen-tag" class="tag-label"></span>
+        <h3 id="specimen-title"></h3>
+        <p id="specimen-note"></p>
+      </div>
+    </div>
+  </dialog>
+
+
+<!-- === PURPOSE: Native 90° Collection Vault Dialog (Displays Filtered Pathway × Division Resources) === -->
+  <dialog id="vault-dialog" class="vault-dialog" aria-labelledby="vault-title">
+    <div class="vault-shell">
+      <div class="vault-topbar">
+        <div class="vault-crumbs">
+          <span id="vault-pathway-badge" class="vault-badge">PATHWAY 01 / 08</span>
+          <span id="vault-division-badge" class="vault-badge vault-badge-gold">DIVISION 01</span>
+        </div>
+        <button id="vault-close" class="icon-btn" type="button" aria-label="Close resource collection">✕</button>
+      </div>
+      <div id="vault-body" class="vault-body"></div>
+    </div>
+  </dialog>
+
+
+
+  <!-- === PURPOSE: Back-to-Top Bridge Positioned Slightly Above Footer === -->
+  <div class="top-bridge">
+    <a href="#top" class="back-to-top" aria-label="Return to top of page">
+      <span class="arrow-up" aria-hidden="true">↑</span> BACK TO TOP
+    </a>
+  </div>
+
+  <!-- === PURPOSE: Grounded Footer with Quote, Description & Legacy Copyright === -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <blockquote id="footer-quote" class="footer-quote"></blockquote>
+      <p id="footer-desc" class="footer-desc"></p>
+      <p class="footer-copy">
+        &copy; 2026 | FOR PLANET .FOR FUTURE. FOR LEGACY. FOR CONTINUITY |
+      </p>
+    </div>
+  </footer>
+
+ 
+<!-- === PURPOSE: Load Modular Data & App Scripts from js/ Folder === -->
+
+  <script src="js/datas.js" defer></script>
+  <script src="js/didyouknow.js" defer></script>
+  <script src="js/quotes.js" defer></script>
+  <script src="js/app.js" defer></script>
+
+
+
+</body>
+</html>
