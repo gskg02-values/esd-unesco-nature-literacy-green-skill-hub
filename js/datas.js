@@ -859,9 +859,57 @@ const HUB_DATA = {
 
   // === SECTION 7 DATA: Latest Additions ===
   latest: [
-    { date: "Dec 2026", title: "New Climate Literacy Bilingual Proverbs Set", category: "ECOLOGICAL VERSE", link: "#" },
-    { date: "Dec 2026", title: "Field Study: Sun-Tracking Buds in Morning Light", category: "OBSERVATIONS", link: "#" },
-    { date: "Nov 2026", title: "ESD 2030 Mapping Guide for Young Observers", category: "SUSTAINABILITY", link: "#" }
+
+
+    {
+      date: "Dec 2026",
+      title: "Planet in One Number — 100 Verified Bilingual Biodiversity Signals (Pillar 05 · Complete 550-Card Archive)",
+      link: "#planet-in-one-number",
+      category: "EVIDENCE LIBRARY"
+    },
+    {
+      date: "Dec 2026",
+      title: "Planet in One Number — 100 Verified Bilingual Energy & Earth Systems Signals (Pillar 04)",
+      link: "#planet-in-one-number",
+      category: "EVIDENCE LIBRARY"
+    },
+    {
+      date: "Dec 2026",
+      title: "Planet in One Number — 100 Verified Bilingual Materials & Resources Signals (Pillar 03)",
+      link: "#planet-in-one-number",
+      category: "EVIDENCE LIBRARY"
+    },
+    {
+      date: "Dec 2026",
+      title: "Planet in One Number — 100 Verified Bilingual Water Signals (Pillar 02)",
+      link: "#planet-in-one-number",
+      category: "EVIDENCE LIBRARY"
+    },
+    {
+      date: "Dec 2026",
+      title: "Planet in One Number — 150 Verified Bilingual Climate & Carbon Signals (Pillar 01)",
+      link: "#planet-in-one-number",
+      category: "EVIDENCE LIBRARY"
+    },
+    {
+      date: "Dec 2026",
+      title: "New Climate Literacy Bilingual Proverbs Set",
+      link: "#divisions",
+      category: "ECOLOGICAL VERSE"
+    },
+    {
+      date: "Dec 2026",
+      title: "Field Study: Sun-Tracking Buds in Morning Light",
+      link: "#observations",
+      category: "OBSERVATIONS"
+    },
+    {
+      date: "Nov 2026",
+      title: "ESD 2030 Mapping Guide for Young Observers",
+      link: "#esd-mapping-guide",
+      category: "SUSTAINABILITY"
+    }
+ 
   ],
 
   // === SECTION 8 DATA: Related Websites (Add More Objects Anytime to Grow the Wall) ===

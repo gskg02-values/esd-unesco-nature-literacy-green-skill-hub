@@ -16,7 +16,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Home Garden · Unedited",
       caption: "Before the morning sun rises high, surface tension holds each droplet intact like a miniature lens.",
       note: "Observed in situ without staging. Notice how the leaf's waxy curve guides excess water neatly down to its own roots.",
-      image: "images/potd-01.jpg"
+      image: "images/potd-1.jpg"
     },
     {
       id: "02",
@@ -25,7 +25,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Home Garden · Unedited",
       caption: "Tightly coiled inside a protective spiral, tender new growth opens only as fast as local light permits.",
       note: "A quiet demonstration of self-protection: fragile cells stay shielded inside curved armor until ready for full sun.",
-      image: "images/potd-02.jpg"
+      image: "images/potd-2.jpg"
     },
     {
       id: "03",
@@ -34,7 +34,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Home Garden · Unedited",
       caption: "Hold a single green leaf against sunlight and an entire hydraulic city reveals itself.",
       note: "Every primary rib splits into looped backup pathways so water keeps moving even if wind or insects tear the edge.",
-      image: "images/potd-03.jpg"
+      image: "images/potd-3.jpg"
     },
     {
       id: "04",
@@ -43,7 +43,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Neighborhood Flora · Unedited",
       caption: "Brief daily exchanges between wings and petals quietly sustain our forests, gardens, and harvests.",
       note: "Captured patiently without disturbing the flower. Staying still for thirty seconds reveals far more than walking fast.",
-      image: "images/potd-04.jpg"
+      image: "images/potd-4.jpg"
     },
     {
       id: "05",
@@ -52,7 +52,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Monsoon Morning · Unedited",
       caption: "Instead of soaking flat, rainwater beads into shimmering spheres that lift dust cleanly off the blade.",
       note: "Nature achieves self-cleaning surfaces purely through microscopic texture—zero synthetic sprays needed.",
-      image: "images/potd-05.jpg"
+      image: "images/potd-5.jpg"
     },
     {
       id: "06",
@@ -61,7 +61,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Neighborhood Tree · Unedited",
       caption: "Beneath rough, scarred bark, dormant buds wait calmly for the right season to renew the canopy.",
       note: "What looks weathered from a distance often shelters remarkable living resilience just beneath the surface.",
-      image: "images/potd-06.jpg"
+      image: "images/potd-6.jpg"
     },
     {
       id: "07",
@@ -70,7 +70,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Home Garden · Unedited",
       caption: "Woven overnight across open air, fine silk anchors flex smoothly with passing gusts instead of snapping.",
       note: "By combining rigid anchor lines with stretchy inner threads, small weavers build resilient shock-absorbing structures.",
-      image: "images/potd-07.jpg"
+      image: "images/potd-7.jpg"
     },
     {
       id: "08",
@@ -79,7 +79,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Garden Floor · Unedited",
       caption: "Even as a blossom fades, its color and moisture return seamlessly to feed the roots below.",
       note: "Nothing in a living garden ends in a landfill—every ending becomes quiet nourishment for the next bud.",
-      image: "images/potd-08.jpg"
+      image: "images/potd-8.jpg"
     },
     {
       id: "09",
@@ -88,7 +88,7 @@ window.PHOTO_OF_DAY_DATA = {
       location: "Avenue Trees · Unedited",
       caption: "Overlapping leaves break harsh noon glare into cool dappled shade without a single watt of electricity.",
       note: "Step under a mature tree at midday and feel the micro-climate shift instantly compared to bare pavement.",
-      image: "images/potd-09.jpg"
+      image: "images/potd-9.jpg"
     },
     {
       id: "10",
