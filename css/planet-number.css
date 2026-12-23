@@ -1,0 +1,667 @@
+/* =========================================================
+   SECTION 07 — PLANET IN ONE NUMBER (Warm Earth-Brown Cards)
+   ========================================================= */
+.pion-section {
+  --pion-bg: transparent;
+  --pion-card-bg: #3B251B;             /* Rich earth-brown card */
+  --pion-card-deep: #2A1912;           /* Deep cocoa tint for CTA & badges */
+  --pion-card-border: #634433;         /* Subtle warm umber border */
+  --pion-gold: #E2B84B;                /* Primary number & glow accent */
+  --pion-gold-soft: #D4AE5A;           /* Section labels inside card */
+  --pion-cream: #F7F0E3;               /* Main card body text */
+  --pion-cream-soft: #E5D7C3;          /* Fact & Tamil secondary text */
+  --pion-muted-on-brown: #CBB9A1;      /* Source footer text */
+
+  --pion-cta-bg: #F3E7DA;              /* Warm blush tint for outer controls */
+  --pion-green: #123328;               /* Outer headings & active pillar */
+  --pion-green-soft: #2A4B3E;          /* Outer subtitle */
+  --pion-maroon: #6C0000;              /* Eyebrow & active sub-section */
+  --pion-border: #D9CCB7;              /* Outer hairline divider */
+  --pion-border-dark: #BFA992;
+  --pion-muted: #5C665F;
+
+  background-color: var(--pion-bg);
+  padding: 3.5rem 0;
+  font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.pion-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Header */
+.pion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--pion-border);
+}
+
+.pion-eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pion-maroon);
+}
+
+.pion-title {
+  margin: 0 0 0.6rem;
+  font-family: 'Besley', 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.85rem);
+  font-weight: 700;
+  color: var(--pion-green);
+  line-height: 1.15;
+}
+
+.pion-subtitle {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pion-green-soft);
+  max-width: 660px;
+  line-height: 1.6;
+}
+
+.pion-counter-box {
+  background: var(--pion-cta-bg);
+  border: 1px solid var(--pion-border-dark);
+  border-radius: 0;
+  padding: 0.75rem 1.2rem;
+  text-align: right;
+}
+
+.pion-counter-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--pion-maroon);
+  margin-bottom: 0.2rem;
+}
+
+.pion-counter-value {
+  font-family: 'Besley', 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--pion-green);
+}
+
+/* Level 1: 5 Pillar Tabs */
+.pion-pillar-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.75rem;
+}
+
+.pion-pillar-btn {
+  appearance: none;
+  background: #FFFBF2;
+  color: var(--pion-green);
+  border: 1px solid var(--pion-border);
+  border-radius: 0;
+  padding: 0.7rem 1.1rem;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.pion-pillar-btn:hover {
+  border-color: var(--pion-maroon);
+}
+
+.pion-pillar-btn.is-active {
+  background: var(--pion-card-bg);
+  color: #F7F0E3;
+  border-color: var(--pion-card-bg);
+}
+
+.pion-pillar-count {
+  margin-left: 0.4rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+/* Level 2: 10 Sub-section Filter Pills */
+.pion-sub-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--pion-border);
+  border-bottom: 1px solid var(--pion-border);
+}
+
+.pion-sub-btn {
+  appearance: none;
+  background: transparent;
+  color: var(--pion-green-soft);
+  border: 1px solid var(--pion-border);
+  border-radius: 0;
+  padding: 0.45rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pion-sub-btn:hover {
+  border-color: var(--pion-maroon);
+  color: var(--pion-maroon);
+}
+
+.pion-sub-btn.is-active {
+  background: var(--pion-cta-bg);
+  border-color: var(--pion-maroon);
+  color: var(--pion-maroon);
+}
+
+/* Meta Strip */
+.pion-meta-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.25rem 0 1.5rem;
+  font-size: 0.8rem;
+  color: var(--pion-muted);
+}
+
+/* Card Grid */
+.pion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Single Number Card — Earth Brown + Subtle Glow Hover */
+.pion-card {
+  background: var(--pion-card-bg);
+  color: var(--pion-cream);
+  border: 1px solid var(--pion-card-border);
+  border-top: 3px solid var(--pion-gold);
+  border-radius: 0;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pion-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--pion-gold);
+  box-shadow:
+    0 0 0 1px rgba(226, 184, 75, 0.55),
+    0 10px 26px rgba(197, 155, 39, 0.28),
+    0 4px 12px rgba(59, 37, 27, 0.22);
+}
+
+.pion-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.pion-card-lane {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pion-gold-soft);
+}
+
+/* UNESCO PAA & UN SDG Alignment Badges Row */
+.pion-align-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.pion-badge-paa,
+.pion-badge-sdg {
+  background: var(--pion-card-deep);
+  border-radius: 0;
+  padding: 0.24rem 0.55rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pion-badge-paa {
+  border: 1px solid rgba(229, 215, 195, 0.35);
+  color: var(--pion-cream-soft);
+}
+
+.pion-badge-sdg {
+  border: 1px solid rgba(226, 184, 75, 0.55);
+  color: var(--pion-gold);
+}
+
+/* Hero Stat Block */
+.pion-stat-block {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(229, 215, 195, 0.18);
+  margin-bottom: 1rem;
+}
+
+.pion-block-label {
+  display: block;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--pion-gold-soft);
+  margin-bottom: 0.35rem;
+}
+
+.pion-number {
+  font-family: 'Besley', 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.1rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  color: var(--pion-gold);
+  line-height: 1.1;
+  margin: 0 0 0.55rem;
+}
+
+.pion-fact {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.58;
+  color: var(--pion-cream-soft);
+}
+
+/* Message & Second Thought Blocks */
+.pion-block {
+  margin-bottom: 1rem;
+}
+
+.pion-block p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--pion-cream);
+}
+
+.pion-second-thought p {
+  font-family: 'Lora', Georgia, serif;
+  font-style: italic;
+  color: #FFF9EE;
+}
+
+.pion-tamil {
+  margin-top: 0.35rem !important;
+  font-size: 0.86rem !important;
+  color: var(--pion-cream-soft) !important;
+  font-style: normal !important;
+}
+
+/* CTA Block */
+.pion-cta-box {
+  background: var(--pion-card-deep);
+  border-left: 3px solid var(--pion-gold);
+  border-radius: 0;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.pion-cta-box p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.58;
+  color: var(--pion-cream);
+  font-weight: 500;
+}
+
+/* Card Footer */
+.pion-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(229, 215, 195, 0.18);
+  margin-top: auto;
+}
+
+.pion-source {
+  font-size: 0.72rem;
+  color: var(--pion-muted-on-brown);
+  line-height: 1.45;
+}
+
+.pion-copy-btn {
+  appearance: none;
+  background: transparent;
+  color: var(--pion-gold);
+  border: 1px solid rgba(226, 184, 75, 0.7);
+  border-radius: 0;
+  padding: 0.35rem 0.7rem;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pion-copy-btn:hover {
+  background: var(--pion-gold);
+  color: var(--pion-card-deep);
+}
+
+/* Empty / Upcoming Pillar State */
+.pion-empty {
+  grid-column: 1 / -1;
+  background: #FFFBF2;
+  border: 1px dashed var(--pion-border-dark);
+  border-radius: 0;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  color: var(--pion-green-soft);
+}
+
+.pion-empty h3 {
+  margin: 0 0 0.5rem;
+  font-family: 'Besley', 'Playfair Display', Georgia, serif;
+  color: var(--pion-green);
+}
+
+/* Load More Button */
+.pion-actions {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.pion-btn {
+  appearance: none;
+  background: var(--pion-card-bg);
+  color: var(--pion-cream);
+  border: 1px solid var(--pion-card-bg);
+  border-radius: 0;
+  padding: 0.8rem 1.8rem;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.pion-btn:hover {
+  background: var(--pion-maroon);
+  border-color: var(--pion-maroon);
+}
+
+@media (max-width: 600px) {
+  .pion-section {
+    padding: 2.5rem 0;
+  }
+  .pion-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Language Toggle Switch (Default: English | தமிழ் | EN + தமிழ்) */
+.pion-meta-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pion-lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--pion-border-dark);
+  background: #FFFBF2;
+  border-radius: 0;
+}
+
+.pion-lang-btn {
+  appearance: none;
+  background: transparent;
+  color: var(--pion-green);
+  border: 0;
+  border-right: 1px solid var(--pion-border);
+  border-radius: 0;
+  padding: 0.36rem 0.72rem;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pion-lang-btn:last-child {
+  border-right: 0;
+}
+
+.pion-lang-btn:hover {
+  background: var(--pion-cta-bg);
+  color: var(--pion-maroon);
+}
+
+.pion-lang-btn.is-active {
+  background: var(--pion-card-bg);
+  color: var(--pion-gold);
+}
+
+/* Comfortable breathing room for Tamil script inside cards */
+.pion-tamil-line {
+  margin-top: 0.45rem !important;
+  font-size: 0.86rem !important;
+  line-height: 1.72 !important;
+  color: var(--pion-cream-soft) !important;
+  font-style: normal !important;
+}
+
+.pion-card.is-ta-only .pion-fact,
+.pion-card.is-ta-only .pion-block p,
+.pion-card.is-ta-only .pion-cta-box p {
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   BOUNDARY GUARD, TAMIL NUMBER SIZING & SUBTLE NUMBER DIVIDER
+   ========================================================= */
+.pion-card {
+  min-width: 0;
+  overflow: hidden; /* Hard boundary guard so text never crosses the card wall */
+}
+
+.pion-number {
+  font-size: clamp(1.85rem, 2.7vw, 2.4rem);
+  line-height: 1.18;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  margin: 0 0 1rem;
+}
+
+/* Balanced scale for wider Tamil script numbers (e.g., பத்தாண்டுகள்) */
+.pion-card.is-ta-only .pion-number {
+  font-size: clamp(1.4rem, 1.85vw, 1.78rem);
+  line-height: 1.32;
+}
+
+/* Subtle fading gold divider + breathing space between Number and Fact */
+.pion-number::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-top: 0.9rem;
+  background: linear-gradient(
+    90deg,
+    rgba(226, 184, 75, 0.55) 0%,
+    rgba(226, 184, 75, 0.16) 72%,
+    transparent 100%
+  );
+}
+
+/* Extra breathing room inside the stat block */
+.pion-stat-block {
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+}
+
+
+/* =====================================================
+   1. GLOWING LIBRARY PROGRESS COUNTER
+   ===================================================== */
+.pion-counter-box {
+  position: relative;
+  background: linear-gradient(135deg, #fffdf7 0%, #eef6f0 100%);
+  border: 1.5px solid #183226;
+  box-shadow:
+    0 0 0 1px rgba(24, 50, 38, 0.08),
+    0 0 18px rgba(42, 122, 82, 0.28),
+    0 0 34px rgba(196, 152, 62, 0.22);
+  animation: pionCounterGlow 3.2s ease-in-out infinite;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pion-counter-box:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 1px rgba(24, 50, 38, 0.14),
+    0 0 24px rgba(42, 122, 82, 0.42),
+    0 0 44px rgba(196, 152, 62, 0.34);
+}
+
+.pion-counter-box .pion-counter-label {
+  color: #7a1f2b;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+
+.pion-counter-box #pion-live-count {
+  color: #183226;
+  text-shadow: 0 0 12px rgba(42, 122, 82, 0.22);
+}
+
+@keyframes pionCounterGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 0 1px rgba(24, 50, 38, 0.08),
+      0 0 14px rgba(42, 122, 82, 0.22),
+      0 0 26px rgba(196, 152, 62, 0.16);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1.5px rgba(42, 122, 82, 0.35),
+      0 0 24px rgba(42, 122, 82, 0.42),
+      0 0 42px rgba(196, 152, 62, 0.32);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pion-counter-box {
+    animation: none;
+  }
+}
+
+/* =====================================================
+   2. ARCHIVE UNIQUENESS NOTE & 5-PILLAR TOPIC PLAN
+   ===================================================== */
+.pion-archive-brief {
+  margin: 1.25rem 0 1.5rem;
+  padding: 1.25rem 1.4rem;
+  background: #fffdf7;
+  border: 1px solid rgba(24, 50, 38, 0.18);
+  border-left: 4px solid #183226;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pion-brief-eyebrow {
+  margin: 0 0 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: #7a1f2b;
+  text-transform: uppercase;
+}
+
+.pion-brief-lead {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #183226;
+  max-width: 82ch;
+}
+
+.pion-uniqueness-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.pion-u-tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #183226;
+  background: #f2f7f3;
+  border: 1px solid rgba(24, 50, 38, 0.2);
+  padding: 0.3rem 0.65rem;
+  letter-spacing: 0.02em;
+}
+
+.pion-topic-plan {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.55rem;
+  padding-top: 0.9rem;
+  border-top: 1px dashed rgba(24, 50, 38, 0.2);
+}
+
+.pion-plan-item {
+  background: #faf6ec;
+  border: 1px solid rgba(24, 50, 38, 0.14);
+  padding: 0.55rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.pion-plan-pillar {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #183226;
+}
+
+.pion-plan-count {
+  font-size: 0.7rem;
+  color: #5a635d;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 960px) {
+  .pion-topic-plan {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  }
+}

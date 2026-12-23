@@ -4039,3 +4039,456 @@ dialog::backdrop {
       inset 0 0 10px rgba(231, 200, 115, 0.2);
   }
 }
+
+/* Show full, uncropped Photo of the Day images inside the archival frame */
+#potd-mount img {
+  width: 100%;
+  height: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  object-position: center;
+  background-color: #10241b;
+  display: block;
+}
+
+
+/* =====================================================
+   ESD 2030 MAPPING GUIDE FOR YOUNG OBSERVERS — MODAL
+   ===================================================== */
+.esd-dialog {
+  width: min(980px, 94vw);
+  max-height: 90vh;
+  padding: 0;
+  border: 2px solid #183226;
+  background: #fffdf7;
+  color: #183226;
+  box-shadow: 0 24px 60px rgba(24, 50, 38, 0.28);
+}
+
+.esd-dialog::backdrop {
+  background: rgba(24, 50, 38, 0.62);
+  backdrop-filter: blur(3px);
+}
+
+.esd-shell {
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
+}
+
+.esd-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  background: #faf6ec;
+  border-bottom: 1.5px solid rgba(24, 50, 38, 0.2);
+}
+
+.esd-topbar-left,
+.esd-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.esd-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #7a1f2b;
+  border: 1px solid rgba(122, 31, 43, 0.35);
+  padding: 0.25rem 0.55rem;
+  background: #fffdf7;
+}
+
+.esd-lang-group {
+  display: inline-flex;
+  border: 1px solid #183226;
+}
+
+.esd-lang-btn {
+  border: 0;
+  background: #fffdf7;
+  color: #183226;
+  padding: 0.32rem 0.65rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.esd-lang-btn + .esd-lang-btn {
+  border-left: 1px solid rgba(24, 50, 38, 0.25);
+}
+
+.esd-lang-btn.is-active {
+  background: #183226;
+  color: #fffdf7;
+}
+
+.esd-body {
+  padding: 1.6rem 1.75rem 2rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.esd-eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #7a1f2b;
+}
+
+.esd-title {
+  margin: 0.2rem 0 0.3rem;
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  line-height: 1.2;
+  color: #183226;
+}
+
+.esd-title-ta {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.05rem, 1.9vw, 1.3rem);
+  font-weight: 700;
+  color: #2c5540;
+}
+
+.esd-intro {
+  margin: 0 0 0.55rem;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #24332b;
+}
+
+.esd-ta {
+  color: #2c4a3b;
+  font-size: 0.91rem;
+  line-height: 1.7;
+  margin-top: 0.28rem;
+}
+
+.esd-sec-title {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #183226;
+  padding-bottom: 0.45rem;
+  border-bottom: 1.5px solid rgba(24, 50, 38, 0.22);
+}
+
+.esd-section .esd-sec-title + .esd-ta {
+  margin: 0.3rem 0 0.9rem;
+  font-weight: 600;
+  color: #7a1f2b;
+}
+
+.esd-paa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.esd-card {
+  background: #faf6ec;
+  border: 1px solid rgba(24, 50, 38, 0.18);
+  border-top: 3px solid #183226;
+  padding: 0.9rem;
+}
+
+.esd-code {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fffdf7;
+  background: #183226;
+  padding: 0.15rem 0.45rem;
+  margin-bottom: 0.45rem;
+}
+
+.esd-card-title {
+  margin: 0 0 0.2rem;
+  font-size: 0.92rem;
+  color: #183226;
+}
+
+.esd-card-text {
+  margin: 0.35rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.esd-sdg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.85rem;
+}
+
+.esd-sdg-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.65rem 0.75rem;
+  background: #fffdf7;
+  border: 1px solid rgba(24, 50, 38, 0.16);
+}
+
+.esd-sdg-code {
+  flex: 0 0 auto;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #7a1f2b;
+  background: #f8ecee;
+  border: 1px solid rgba(122, 31, 43, 0.25);
+  padding: 0.2rem 0.45rem;
+}
+
+.esd-sdg-desc {
+  font-size: 0.83rem;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.esd-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 0.85rem;
+}
+
+.esd-step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 0.9rem;
+  padding: 0.95rem 1.05rem;
+  background: #f2f7f3;
+  border: 1px solid rgba(24, 50, 38, 0.2);
+}
+
+.esd-step-num {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #7a1f2b;
+  line-height: 1;
+  padding-top: 0.15rem;
+}
+
+.esd-step-title {
+  margin: 0 0 0.2rem;
+  font-size: 0.96rem;
+  color: #183226;
+}
+
+.esd-step-text {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.esd-table-wrap {
+  overflow-x: auto;
+  margin-top: 0.85rem;
+}
+
+.esd-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.esd-table th,
+.esd-table td {
+  border: 1px solid rgba(24, 50, 38, 0.2);
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.esd-table th {
+  background: #183226;
+  color: #fffdf7;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.esd-table tr:nth-child(even) td {
+  background: #faf6ec;
+}
+
+.esd-tbl-pillar {
+  font-weight: 700;
+  color: #183226;
+}
+
+.esd-tbl-tags {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #7a1f2b;
+  white-space: nowrap;
+}
+
+.esd-pledge {
+  background: #183226;
+  color: #fffdf7;
+  padding: 1.25rem 1.4rem;
+  border-left: 5px solid #c4983e;
+}
+
+.esd-pledge-title {
+  margin: 0 0 0.25rem;
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f3d58d;
+}
+
+.esd-pledge .esd-ta {
+  color: #e2efe7;
+}
+
+.esd-pledge-quote {
+  margin: 0.6rem 0 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  font-style: italic;
+}
+
+.esd-pledge-foot {
+  margin-top: 1rem;
+}
+
+.esd-jump-btn {
+  background: #fffdf7;
+  color: #183226;
+  border-color: #fffdf7;
+  text-decoration: none;
+  display: inline-block;
+}
+
+@media (max-width: 640px) {
+  .esd-body {
+    padding: 1.15rem 1rem 1.5rem;
+  }
+  .esd-step {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}
+
+@media print {
+  body > *:not(#esd-guide-dialog) {
+    display: none !important;
+  }
+  .esd-dialog {
+    position: static;
+    width: 100%;
+    max-height: none;
+    border: 0;
+    box-shadow: none;
+  }
+  .esd-topbar,
+  .esd-pledge-foot {
+    display: none !important;
+  }
+  .esd-body {
+    overflow: visible;
+    padding: 0;
+  }
+}
+
+/* =====================================================
+   COLLABORATOR'S NOTE (SECTION 8B — BELOW AUTHOR CARD)
+   ===================================================== */
+.collab-note {
+  margin-top: 1.25rem;
+  padding: 1.4rem 1.6rem;
+  background: #faf6ec;
+  border: 1px solid rgba(24, 50, 38, 0.22);
+  border-left: 4px solid #183226;
+  border-top: 2px solid #c4983e;
+  color: #1e2d24;
+}
+
+.collab-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed rgba(24, 50, 38, 0.22);
+}
+
+.collab-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: #7a1f2b;
+  text-transform: uppercase;
+}
+
+.collab-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #f3d58d;
+  background: #183226;
+  padding: 0.24rem 0.65rem;
+  border-left: 3px solid #c4983e;
+}
+
+.collab-lead {
+  margin: 0 0 0.75rem;
+  font-size: 0.97rem;
+  line-height: 1.68;
+  color: #183226;
+}
+
+.collab-body {
+  margin: 0 0 0.75rem;
+  font-size: 0.91rem;
+  line-height: 1.68;
+  color: #26362d;
+}
+
+.collab-signoff {
+  margin-top: 1rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid rgba(24, 50, 38, 0.14);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.9rem;
+}
+
+.collab-name {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #183226;
+}
+
+.collab-role {
+  font-size: 0.78rem;
+  color: #5b6860;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 640px) {
+  .collab-note {
+    padding: 1.15rem 1.1rem;
+  }
+}
